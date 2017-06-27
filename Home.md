@@ -1,10 +1,5 @@
-## 개발 환경
-* [Visual Studio 2017 Preview version 15.3](https://www.visualstudio.com/vs/preview/)
-* [.NET Core 2.0 Preview 1](https://www.microsoft.com/net/core/preview)
-
-## 프로젝트 구조
-- `Handlers/`: 실제 각 "플러그인" 을 구현하는 핸들러 코드들의 집합
-- `Resources/`: 이미지나 기타 파일 등 리소스 파일들의 집합
+## 뭐 하는 프로젝트인가요?
+설명에 있잖아요. ActiveX 만드는 프로젝트입니다.
 
 ## 로드맵
 ### 동작 확인 완료
@@ -20,6 +15,14 @@
 
 ### 구현 예정
 - nProtect Online Security (`NProtectHandler`)
+
+## 프로젝트 구조
+- `Handlers/`: 실제 각 "플러그인" 을 구현하는 핸들러 코드들의 집합
+- `Resources/`: 이미지나 기타 파일 등 리소스 파일들의 집합
+
+## 개발 환경
+* [Visual Studio 2017 Preview version 15.3](https://www.visualstudio.com/vs/preview/)
+* [.NET Core 2.0 Preview 1](https://www.microsoft.com/net/core/preview)
 
 ## FAQ
 - 왜 굳이 아직 릴리즈되지도 않은 닷넷 코어 2.0을 써서 VS 2017 프리뷰를 귀찮게 설치해야 하나요?
