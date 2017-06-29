@@ -9,6 +9,9 @@
 * [Visual Studio 2017 Preview version 15.3](https://www.visualstudio.com/vs/preview/)
 * [.NET Core 2.0 Preview 1](https://www.microsoft.com/net/core/preview)
 
+## 동작하는 사이트
+* [한국도로교통공단](https://dls.koroad.or.kr) (Windows Chrome)
+
 ## FAQ
 - 왜 굳이 아직 릴리즈되지도 않은 닷넷 코어 2.0을 써서 VS 2017 프리뷰를 귀찮게 설치해야 하나요?
   - 닷넷 코어 1.1은 아직 닷넷 프레임워크에서 포팅되지 않는 기능이 많고 여러모로 불완전합니다.
